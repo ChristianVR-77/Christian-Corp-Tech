@@ -4,16 +4,14 @@ body{font-family:'Inter',system-ui,sans-serif;color:var(--text);background:#fff;
 a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
 .top{border-bottom:1px solid var(--line)}
-.top .in{max-width:720px;margin:0 auto;padding:1rem 1.5rem;display:flex;justify-content:space-between;font-size:.9rem}
+.top .in{max-width:720px;margin:0 auto;padding:1rem 1.5rem;font-size:.9rem}
 .top .brand{font-family:'Merriweather',Georgia,serif;font-weight:700;color:var(--navy)}
 article{max-width:720px;margin:0 auto;padding:3.5rem 1.5rem 2rem}
-article .kicker{color:var(--accent);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;margin-bottom:.8rem}
-article h1{font-family:'Merriweather',Georgia,serif;color:var(--ink);font-size:clamp(1.7rem,4.5vw,2.4rem);line-height:1.25;margin-bottom:.8rem}
-article .meta{color:var(--muted);font-size:.9rem;padding-bottom:1.5rem;margin-bottom:2rem;border-bottom:1px solid var(--line)}
+article h1{padding-bottom:1.2rem;margin-bottom:2rem;border-bottom:1px solid var(--line);font-family:'Merriweather',Georgia,serif;color:var(--ink);font-size:clamp(1.7rem,4.5vw,2.4rem);line-height:1.25;}
 article h2{font-family:'Merriweather',Georgia,serif;color:var(--ink);font-size:1.25rem;margin:2.2rem 0 .8rem}
 article p{margin-bottom:1.2rem}
-.back{max-width:720px;margin:0 auto;padding:1rem 1.5rem 4rem}
-.back a{display:inline-block;padding:.6rem 1.1rem;border:1px solid var(--line);border-radius:8px;font-weight:600;font-size:.92rem}
-.back a:hover{background:var(--soft);text-decoration:none}
 .foot{text-align:center;color:var(--muted);font-size:.85rem;padding:1.5rem;border-top:1px solid var(--line)}
 @media(max-width:480px){body{font-size:17px}}
+
+article .sig{text-align:right;color:var(--muted);font-size:.95rem;margin-top:2.5rem}
+.foot p{margin:0}
